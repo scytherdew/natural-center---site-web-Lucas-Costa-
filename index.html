@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Natural Center — Saúde, Fitness & Produtos Naturais</title>
+
+<style>
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --muted: #4d4d4d;
+  --green: #18a86b;
+  --green-light: #42c48c;
+  --radius: 14px;
+  --container: 1100px;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  margin:0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 28px;
+}
+
+/* HEADER */
+header {
+  position: sticky;
+  top:0;
+  background:#ffffffdd;
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid #e2e2e2;
+}
+.header-inner {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+  color:var(--green);
+  font-weight:800;
+  font-size:1.4rem;
+}
+.nav {
+  display:flex;
+  gap:18px;
+}
+.nav a {
+  text-decoration:none;
+  color:var(--muted);
+  font-weight:600;
+}
+.nav a:hover {
+  color:var(--green);
+}
+
+/* HERO */
+.hero {
+  padding:60px 0;
+}
+.hero-grid {
+  display:grid;
+  grid-template-columns:1fr 420px;
+  gap:40px;
+  align-items:center;
+}
+.hero-title {
+  font-size:2.4rem;
+  font-weight:800;
+}
+.hero-sub {
+  color:var(--muted);
+  margin:16px 0 20px;
+  max-width:50ch;
+}
+.btn {
+  padding:12px 20px;
+  border-radius:var(--radius);
+  font-weight:700;
+  text-decoration:none;
+}
+.btn.primary {
+  background:var(--green);
+  color:white;
+}
+.btn.secondary {
+  border:2px solid var(--green);
+  color:var(--green);
+}
+.hero-card {
+  background:#f2fdf7;
+  border-radius:var(--radius);
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:0;
+}
+.hero-img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* PRODUCTS */
+.section { padding:50px 0; }
+.section h2 { margin-bottom:20px; }
+
+.products {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.product {
+  background:#f7f7f7;
+  border-radius:var(--radius);
+  padding:18px;
+  display:flex;
+  flex-direction:column;
+}
+.product img {
+  width:100%;
+  border-radius:var(--radius);
+  height:150px;
+  object-fit:cover;
+}
+.product .tag {
+  margin-top:10px;
+  font-size:0.9rem;
+  color:var(--green);
+  font-weight:700;
+}
+.product h3 {
+  margin:8px 0;
+}
+.product p {
+  font-size:0.95rem;
+  color:var(--muted);
+}
+
+/* ABOUT */
+.about-grid {
+  display:grid;
+  grid-template-columns:1fr 420px;
+  gap:30px;
+  align-items:center;
+}
+.bio-image {
+  width:100%;
+  height:100%;
+  border-radius:var(--radius);
+  object-fit:cover;
+  background:#f2f2f2;
+}
+
+/* CONTACT */
+.contact-box {
+  background:#f7f7f7;
+  border-radius:var(--radius);
+  padding:20px;
+}
+footer {
+  text-align:center;
+  padding:20px 0;
+  color:var(--muted);
+  border-top:1px solid #e2e2e2;
+  margin-top:30px;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+  .hero-grid, .about-grid {
+    grid-template-columns:1fr;
+  }
+  .products { grid-template-columns:1fr 1fr; }
+}
+@media(max-width:600px){
+  .products { grid-template-columns:1fr; }
+  .nav { display:none; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container header-inner">
+    <a class="brand" href="#">Natural Center</a>
+    <nav class="nav">
+      <a href="#products">Produtos</a>
+      <a href="#about">Sobre</a>
+      <a href="#contact">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+
+    <div>
+      <h1 class="hero-title">Saúde, energia e qualidade de vida</h1>
+      <p class="hero-sub">
+        Suplementos, vitaminas, chás naturais, superfoods e muito mais.
+        Tudo para elevar sua performance e melhorar seu bem-estar.
+      </p>
+
+      <a class="btn primary" href="#products">Ver produtos</a>
+      <a class="btn secondary" href="https://wa.me/5585991200427">WhatsApp</a>
+    </div>
+
+    <aside class="hero-card">
+      <img class="hero-img" src="https://images.unsplash.com/photo-1589571894960-20bbe2828d0a?auto=format&fit=crop&w=900&q=60" alt="Suplementos fitness">
+    </aside>
+
+  </div>
+</section>
+
+<section class="section" id="products">
+  <div class="container">
+    <h2>Produtos em destaque</h2>
+
+    <div class="products">
+
+      
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=800&q=60" alt="Pré-treino">
+        <div class="tag">Energia</div>
+        <h3>Pré-treino Energético</h3>
+        <p>Aumenta foco e disposição para treinos intensos.</p>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443?auto=format&fit=crop&w=800&q=60" alt="Chás naturais">
+        <div class="tag">Chás Naturais</div>
+        <h3>Blends Detox</h3>
+        <p>Chás funcionais ricos em antioxidantes.</p>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=60" alt="Superfoods">
+        <div class="tag">Superfoods</div>
+        <h3>Spirulina & Moringa</h3>
+        <p>Vitaminas naturais para energia e imunidade.</p>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1494390248081-4e521a5940db?auto=format&fit=crop&w=800&q=60" alt="Vitamínicos">
+        <div class="tag">Vitaminas</div>
+        <h3>Multivitamínico Premium</h3>
+        <p>Completo para saúde e disposição diária.</p>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=800&q=60" alt="Snacks saudáveis">
+        <div class="tag">Snacks</div>
+        <h3>Barras Proteicas</h3>
+        <p>Lanches rápidos e nutritivos para o dia a dia.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container about-grid">
+
+    <div>
+      <h2>Sobre nós</h2>
+      <p>
+        A Natural Center é especializada em produtos naturais, suplementação,
+        vitaminas e itens para quem busca um estilo de vida saudável e ativo.
+      </p>
+      <p style="color:var(--muted); margin-top:10px;">
+        Endereço: Rua Guilherme Rocha, 1299 — Fortaleza, CE <br>
+        WhatsApp: <a href="https://wa.me/5585991200427" style="color:var(--green);">+55 (85) 9 9120-0427</a><br>
+        Instagram: <a href="https://www.instagram.com/_naturalcenter/" style="color:var(--green);">@_naturalcenter</a>
+      </p>
+    </div>
+
+    <aside>
+      <img class="bio-image" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=60" alt="Produtos naturais">
+    </aside>
+
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <h2>Fale conosco</h2>
+
+    <div class="contact-box">
+      <p><strong>Endereço:</strong> Rua Guilherme Rocha, 1299 — Fortaleza, CE</p>
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/5585991200427" style="color:var(--green)">+55 (85) 9 9120-0427</a></p>
+      <p><strong>Instagram:</strong> <a href="https://www.instagram.com/_naturalcenter/" style="color:var(--green)">@_naturalcenter</a></p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © Natural Center — Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
